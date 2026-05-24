@@ -1,0 +1,163 @@
+/* Primary color for dark theme */
+.dark-col-primary {
+    background-color: #ffffff !important;
+}
+
+/* Secondary color for dark theme */
+.dark-col-secondary {
+    background-color: #aedae0 !important;
+}
+
+/* Accent color for dark theme */
+.dark-col-accent {
+    background-color: #ffd900 !important;
+}
+
+/* Background color for dark theme */
+.dark-col-background {
+    background-color: #212121 !important;
+}
+
+/* Transparent color for dark theme */
+.dark-col-transparent {
+    background-color: rgba(33, 33, 33, 0.5) !important;
+}
+
+/* Text color for dark theme */
+.dark-col-text {
+    color: #CCCCCC !important;
+}
+
+/* Navbar style for dark theme */
+.dark-nav {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Footer style for dark theme */
+.dark-foot {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Carousel border style for dark theme */
+.dark-carousel-border {
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Navbar toggler style for dark theme */
+.dark-navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.15) !important;
+}
+
+/* Navbar toggler icon style for dark theme */
+.dark-navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Cpath stroke='rgba(255, 255, 255, 1)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E") !important;
+}
+
+/* Input field style for dark theme */
+.dark-input {
+    background-color: #212121;
+    color: #CCCCCC;
+}
+
+/* Venue card style for dark theme */
+.dark-venue {
+    background-color: #212121 !important;
+    border: 2px solid #CCCCCC !important;
+    border-radius: 10px;
+    margin-top: 2vh !important;
+    padding: 5px !important;
+}
+
+/* Venue image style for dark theme */
+.dark-venue img {
+    border: 1px solid #CCCCCC;
+    border-radius: 10px;
+    margin: 2px;
+}
+
+/* Button style for dark theme */
+.dark-btn {
+    cursor: pointer;
+    background-color: #aedae0;
+    color: #333333;
+}
+
+/* Calendar container for dark theme */
+.dark-cal {
+    background-color: #212121;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(255, 255, 255, 0.1);
+}
+
+/* Calendar header for dark theme */
+.dark-cal #calendarHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+/* Calendar title for dark theme */
+.dark-cal #calendarTitle {
+    font-size: 1.5em;
+    color: #CCCCCC;
+}
+
+/* Calendar table for dark theme */
+.dark-cal #cal {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+/* Calendar table cells for dark theme */
+.dark-cal #cal td {
+    width: 14.28%; /* 100% / 7 days */
+    height: 80px;
+    text-align: center;
+    vertical-align: middle;
+    border: 1px solid #333;
+}
+
+/* Calendar table headers for dark theme */
+.dark-cal #cal th {
+    height: 50px;
+    text-align: center;
+    vertical-align: middle;
+    background-color: #CCCCCC;
+    color: #212121;
+}
+
+/* Calendar table cell with booking for dark theme */
+.dark-cal #cal td[style*="background-color: red"] {
+    background-color: #ff0000;
+    color: #fff;
+}
+
+/* Catering table style for dark theme */
+.dark-catering {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #212121;
+    color: #f5f5f5;
+    margin: 0 auto;
+}
+
+.dark-catering th, .dark-catering td {
+    text-align: center;
+    padding: 10px;
+    border: 1px solid #000000;
+}
+
+.dark-catering th {
+    background-color: #aedae0;
+    color: #333333;
+}
+
+.dark-catering tr:nth-child(even) {
+    background-color: #444444;
+}
+
+.dark-catering tr:hover {
+    background-color: #666666;
+    cursor: pointer;
+}

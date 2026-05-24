@@ -1,0 +1,50 @@
+/* Styles for jQuery UI Autocomplete widget */
+
+/* Set the maximum height for the autocomplete dropdown and enable vertical scroll if the content exceeds this height */
+.ui-autocomplete {
+    max-height: 200px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding-right: 20px;
+}
+
+/* Style for each item in the autocomplete dropdown */
+.ui-autocomplete li {
+    padding: 10px;
+    background-color: #f9f9f9;
+    border-bottom: 1px solid #ccc;
+}
+
+/* Style for an item in the autocomplete dropdown when the mouse hovers over it */
+.ui-autocomplete li:hover {
+    background-color: #f2f2f2;
+}
+
+/* Style for an item in the autocomplete dropdown when it is selected */
+.ui-autocomplete .ui-state-focus {
+    background-color: #ddd;
+}
+
+/* Dark mode styles for autocomplete */
+
+/* Style for the autocomplete dropdown in dark mode */
+body.dark-mode .ui-autocomplete {
+    background-color: #333;
+    color: #fff;
+}
+
+/* Style for each item in the autocomplete dropdown in dark mode */
+body.dark-mode .ui-autocomplete li {
+    background-color: #444;
+    border-bottom: 1px solid #555;
+}
+
+/* Style for an item in the autocomplete dropdown in dark mode when the mouse hovers over it */
+body.dark-mode .ui-autocomplete li:hover {
+    background-color: #555;
+}
+
+/* Style for an item in the autocomplete dropdown in dark mode when it is selected */
+body.dark-mode .ui-autocomplete .ui-state-focus {
+    background-color: #666;
+}

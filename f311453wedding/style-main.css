@@ -1,0 +1,172 @@
+/* Styles for the navbar brand */
+.navbar-brand {
+    display: flex;
+    align-items: center;
+}
+
+/* Styles for the active navigation link in light mode */
+.nav-link.light-active {
+    border: 2px solid #000;
+    border-radius: 5px;
+}
+
+/* Styles for the active navigation link in dark mode */
+.nav-link.dark-active {
+    border: 2px solid #fff;
+    border-radius: 5px;
+}
+
+/* Transition effect for navigation items */
+.nav-item {
+    transition: opacity 0.3s ease;
+}
+
+/* Opacity change on hover for navigation items */
+.nav-item:hover {
+    opacity: 0.6;
+}
+
+/* Margin below the header */
+header {
+    margin-bottom: 15px;
+}
+
+/* Styles for the body when it's a flex container */
+body.d-flex {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Transition effect for the body's background color */
+body {
+    transition: background-color 0.5s ease;
+    min-width: 350px;
+}
+
+/* Transition effects for various elements */
+.navbar, .navbar-brand, .nav-link, .footer, .carousel-text, .carousel-text p, .carousel-text h1, footer p, li {
+    transition: background-color 0.5s ease, color 0.5s ease;
+}
+
+/* Full width for certain elements */
+.full-width {
+    max-width: 100% !important;
+}
+
+/* Styles for the carousel container */
+.carousel-container {
+    display: flex;
+    justify-content: center;
+}
+
+/* Positioning for the carousel title */
+#carousel-title {
+    position: relative;
+}
+
+/* Styles for the carousel items */
+.carousel-item img {
+    height: 80vh;
+    object-fit: cover;
+}
+
+.carousel-item-small img {
+    height: 50vh !important;
+    object-fit: cover;
+}
+
+/* Styles for the text within the carousel */
+.carousel-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 1000;
+    padding: 10px 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* No margin for these text elements */
+.carousel-text p, .carousel-text h1, footer p {
+    margin: 0;
+}
+
+/* Flex grow for the main content */
+main.flex-grow-1 {
+    flex-grow: 1;
+}
+
+/* Styles for the footer when it's a flex container */
+footer.d-flex {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+/* Padding for the footer text */
+#footerText {
+    padding: 5px;
+}
+
+/* No list style for list items */
+li {
+    list-style: none;
+}
+
+/* Styles for input fields when they're focused */
+input:focus {
+    border: 2px solid #ffd900 !important;
+    box-shadow: 0 0 10px #ffd900 !important;
+}
+
+/* Styles for buttons, excluding the navbar toggler in both light and dark modes */
+.btn:not(.light-navbar-toggler):not(.dark-navbar-toggler),
+.btn:not(.light-navbar-toggler):not(.dark-navbar-toggler) a {
+    cursor: pointer;
+    background-color: #aedae0;
+    border: none;
+}
+
+/* Hover and active styles for buttons, excluding the navbar toggler in both light and dark modes */
+.btn:not(.light-navbar-toggler):not(.dark-navbar-toggler):hover,
+.btn:not(.light-navbar-toggler):not(.dark-navbar-toggler) a:hover {
+    background-color: #ffd900;
+}
+
+.btn:not(.light-navbar-toggler):not(.dark-navbar-toggler):active,
+.btn:not(.light-navbar-toggler):not(.dark-navbar-toggler) a:active {
+    background-color: #8cacc4;
+}
+
+/* Bold font for titles */
+.title {
+    font-weight: bold;
+}
+
+/* Styles for the map */
+.map {
+    height: 400px;
+    width: 100%;
+}
+
+/* Styles for the venue catering table */
+#cateringInfo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Styles for the venue calendar */
+#calendarHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+#calendarHeader > * {
+    flex: 1;
+    text-align: center;
+}
